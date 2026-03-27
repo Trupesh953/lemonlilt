@@ -1,0 +1,888 @@
+@media screen and (max-width:950px) {
+
+    .hero-lemonlilt::before {
+        display: none;
+    }
+
+    .extra-svg {
+        display: block;
+
+    }
+
+    .extra-svg img {
+        position: fixed;
+        top: 3.5vw;
+        padding: 0 2vw;
+        width: 32vw;
+        z-index: 1000;
+    }
+
+    .logo-lemonlilt {
+        display: none;
+    }
+
+    .hero-lemonlilt img {
+        display: none;
+    }
+
+    .hero-lemonlilt {
+        background-image: url(hero-page-m.png);
+        background-position: center;
+        background-size: cover;
+    }
+
+    .main-header-box {
+        position: fixed;
+        align-items: center;
+        left: 68%;
+        width: 59vw;
+        height: 8.6vw;
+        border-radius: 1.5vw;
+        top: 2.5vw;
+    }
+
+
+    .scrolling-header {
+        position: fixed;
+        top: 14vw;
+        width: 93vw;
+        height: 5vw;
+        border-radius: 1.7vw;
+    }
+
+    .text-scrolling p {
+        font-size: 2.5vw;
+    }
+
+    .explor-box {
+        display: none;
+    }
+
+    .search-box {
+        position: fixed;
+        align-items: center;
+        justify-content: center;
+        left: 36vw;
+        height: 5vw;
+        width: 11vw;
+        font-size: 2.4vw;
+        background: none;
+    }
+
+    .search-box p {
+        font-weight: 700;
+        font-size: 2.7vw;
+        padding-right: 4.5vw;
+        padding-bottom: 0.5vw;
+        /* text-transform: capitalize; */
+        font-family: neue-haas-grotesk-display, sans-serif;
+    }
+
+    .search-box img {
+        display: none;
+    }
+
+    .cart p {
+        font-weight: 700;
+        font-size: 2.7vw;
+        padding-bottom: 0.5vw;
+
+        font-family: neue-haas-grotesk-display, sans-serif;
+    }
+
+    .hamburger {
+        display: none;
+    }
+
+    .menu-btn {
+        font-weight: 700;
+        font-size: 2.7vw;
+        padding-bottom: 0.5vw;
+        font-family: neue-haas-grotesk-display, sans-serif;
+    }
+
+    .hero-content {
+        bottom: 3vw;
+    }
+
+    .shop-btn {
+        height: 8vw;
+        width: 28vw;
+        font-size: 4vw;
+        border-radius: 1.5vw;
+    }
+
+    .hero-content-text h1 {
+        font-size: 4.7vw;
+        padding-top: 6.5vw;
+    }
+
+    .hero-content-text p {
+        font-size: 2.8vw;
+        padding-top: 1vw;
+        width: 87%;
+    }
+
+    /* ...................collection-page  .........................  */
+
+
+    .collection-page {
+        height: auto;
+        padding: 3vw;
+    }
+
+    .collection-header {
+        height: auto;
+        padding: 3vw 0 5vw 0;
+    }
+
+    .collection-header h1 {
+        font-size: 4.5vw;
+    }
+
+    .view-product {
+        width: 25vw;
+        height: 6vw;
+        font-size: 3vw;
+        padding: 1vw 1vw;
+        border-radius: 2vw;
+    }
+
+    .collection-list {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 2vw;
+        overflow: visible;
+    }
+
+    .collection-item {
+        width: calc(50% - 1vw);
+        height: auto;
+        flex: unset;
+        border: 1.5px solid #E1E1E1;
+        border-radius: 4.5vw;
+        gap: 1.6vw;
+        padding: 1vw;
+
+    }
+
+    .collection-item:first-child {
+        width: 100%;
+        height: 100%;
+
+    }
+
+    .shop-collection .collection-item:nth-child(5n+1) {
+        width: 100%;
+        height: auto;
+    }
+
+    .shop-collection .collection-item:nth-child(5n+1) .collection-card {
+        padding: 5vw;
+    }
+
+    .collection-item:first-child .collection-card {
+        padding: 5vw;
+    }
+
+/*     
+    .collection-item:first-child.collection-card .product-info .add-btn{
+        bottom: 8vw;
+    }
+    */
+
+    .collection-img {
+        border-radius: 4vw;
+        padding-bottom: 2vw;
+    }
+
+    .collection-card {
+        height: auto;
+        padding: 2vw;
+        border-radius: 2.6vw;
+    }
+
+    .product-info h4 {
+        font-size: 2.2vw;
+        line-height: 1.2;
+    }
+
+    .product-info span {
+        font-size: 2.6vw;
+    }
+
+    .product-info .add-btn {
+        font-size: 5vw;
+        right: 2vw;
+        bottom: 5vw;
+        height: 2.5vw;
+    }
+
+    .new-tag {
+        font-size: 2.5vw;
+        top: 3vw;
+        left: 3vw;
+    }
+
+
+    /* ................... 2nd hero page...................  */
+
+    .second-hero-content {
+        bottom: 5vw;
+    }
+
+    .second-shop-btn {
+        font-size: 5vw;
+        height: 9vw;
+        width: 33vw;
+        border-radius: 2.5vw;
+        text-transform: lowercase;
+    }
+
+    .second-hero-content-text h1 {
+        font-size: 4.5vw;
+        padding-top: 8vw;
+    }
+
+    .second-hero-content-text p {
+        font-size: 2.8vw;
+        width: 86%;
+        padding-top: 1vw;
+        line-height: 1.2;
+    }
+
+
+    /* .......................... 2nd collection page....................  */
+
+    /* .tn .collection-item:first-child {
+
+        width: calc(50% - 1vw);
+        height: auto;
+    } */
+
+    /* .................. video-page .....................................  */
+
+    .video-section {
+        min-height: 120vw;
+    }
+
+    .video-header {
+        height: auto;
+    }
+
+    .video-header h1 {
+        font-size: 7.5vw;
+        width: 90%;
+        padding: 0;
+        text-align: center;
+        padding-top: 5vw;
+    }
+
+    .video-content {
+        height: auto;
+
+    }
+
+    .left-box {
+        left: 10%;
+    }
+
+    .right-box {
+        right: 10%
+    }
+
+    .ply-box {
+        font-size: 6vw;
+    }
+
+    .rotate-main-box {
+        height: 80vw;
+        width: 80vw;
+        padding-top: 17vw;
+    }
+
+    .center-img-box {
+        height: 30vw;
+        width: 53vw;
+        border-radius: 6vw;
+    }
+
+    /* ............. last-section....................................  */
+
+    .footer {
+        flex-direction: column;
+        gap: 6vw;
+    }
+
+    .right-footer {
+        width: 100%;
+        order: 1;
+    }
+
+    .right-footer-subbox {
+        padding: 3vw;
+        border-radius: 4vw;
+        gap: 4vw;
+        background: none;
+        border: none;
+    }
+
+    .brand-logo-img {
+        width: 33vw;
+        opacity: 1;
+    }
+
+    .right-footer-subbox p {
+        font-size: 3.2vw;
+        line-height: 1.3;
+        opacity: 0.5;
+    }
+
+
+    .left-footer {
+        width: 100%;
+        flex-direction: column;
+        gap: 4vw;
+        order: 2;
+        padding: 2vw;
+    }
+
+    .left-footer-subbox {
+        padding-bottom: 3vw;
+    }
+
+    .left-footer-subbox h3 {
+        font-size: 3.4vw;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font-weight: 100;
+
+    }
+
+    .left-footer-subbox h3::after {
+        content: "+";
+        font-size: 4vw;
+    }
+
+    .left-footer-subbox.active h3::after {
+        content: "-";
+    }
+
+    .left-footer-subbox p {
+        font-size: 3.2vw;
+        padding-bottom: 2vw;
+        display: none;
+    }
+
+    .center-footer {
+        width: 100%;
+        order: 3;
+        gap: 5vw;
+        align-items: flex-start;
+        text-align: left;
+        padding: 3vw 2vw;
+    }
+
+
+    .center-footer-subbox-top {
+        flex-direction: row;
+        justify-content: center;
+        gap: 8vw;
+        font-size: 3vw;
+
+    }
+
+    .center-footer-subbox-bottom {
+        font-size: 3vw;
+        text-align: center;
+    }
+
+    .video-close {
+        height: 12vw;
+        width: 12vw;
+        top: 5vw;
+    }
+
+
+
+    /* ......................card slider .........................  */
+
+    .cart-wrapper {
+        width: 90vw;
+        position: fixed;
+        left: 5vw;
+        top: 5vw;
+        padding: 1.5vw;
+        border-radius: 3vw;
+
+    }
+
+    .cart-container {
+        padding: 2vw 2vw
+    }
+
+    .cart-header {
+        padding: 1vw;
+    }
+
+    .cart-header p {
+        font-size: 4vw;
+    }
+
+    .cart-close svg {
+        width: 3vw;
+        height: 2vw;
+    }
+
+    .cart-body {
+        padding: 4vw 2vw;
+    }
+
+    .cart-body h3 {
+        font-size: 3.7vw;
+        padding-bottom: 1.5vw;
+    }
+
+    .cart-body p {
+        font-size: 2.9vw;
+    }
+
+    .cart-shop-now {
+        font-size: 3vw;
+        gap: 1vw;
+    }
+
+
+    .cart-shop-now svg {
+        width: 2.5vw;
+        height: 5.5vw;
+    }
+
+    .cart-footer {
+        border-radius: 1.5vw;
+    }
+
+    .cart-checkout {
+        font-size: 3.5vw;
+        padding: 2vw;
+    }
+
+    .cart-total {
+        font-size: 3vw;
+    }
+
+
+    /* .................. menu-slider ......................  */
+
+    .menu-top-box p {
+        font-size: 3.8vw;
+        padding-bottom: 2vw;
+        /* line-height: 5vw; */
+    }
+
+    .menu-slider {
+        top: 22vw;
+        left: 41.5vw;
+        height: auto;
+        padding: 2vw;
+        width: 58.02vw;
+        transform: unset;
+        border-radius: 5px;
+    }
+
+    .menu-slider-box {
+        padding: 5vw 3vw;
+        border-radius: 2vw;
+    }
+
+    .menu-center-box {
+        padding-top: 2vw;
+    }
+
+    .menu-center-box .toggle {
+        font-size: 3.3vw;
+        padding: 1.5vw 0;
+    }
+
+    .menu-center-box .toggle span {
+        font-size: 3.5vw;
+    }
+
+    .menu-center-box .toggle {
+        font-size: 3.3vw;
+        padding: 2.5vw 0;
+    }
+
+    .menu-center-box .toggle span {
+        font-size: 3.5vw;
+    }
+
+    .menu-bottom-box {
+        padding-top: 13vw;
+    }
+
+    .menu-bottom-box p {
+        font-size: 3.5vw;
+        padding-bottom: 2vw;
+    }
+
+    .menu-list p {
+        font-size: 3vw;
+        padding-top: 1.3vw;
+    }
+
+    /* ....................... collection-info ...........................  */
+
+
+    .collection-info.active {
+        width: 100%;
+        right: unset;
+        left: 0;
+        min-height: 50vw;
+        height: auto;
+        border-radius: 8px;
+    }
+
+    .collection-info-bottom {
+        padding-top: 1vw;
+        background: #b1adad3b;
+    }
+
+    .collection-info-header h2 {
+        font-size: 3vw;
+    }
+
+    .collection-info-header span {
+        font-size: 2.5vw;
+    }
+
+    .product-size-header {
+        padding-top: 1.5vw;
+    }
+
+    .product-size-header-left {
+        width: 41vw;
+        height: 6vw;
+        padding: 1.5vw 2vw;
+        border-radius: 1vw;
+        background: #bdb7b775;
+    }
+
+    .product-size-header-left ul {
+        gap: 7vw;
+    }
+
+    .product-size-header-left ul li {
+        font-size: 2.5vw;
+    }
+
+    .product-size-header-left ul li strong {
+        font-size: 2.5vw;
+    }
+
+    .product-size-header-left ul li strong::after {
+        font-size: 1.9vw;
+    }
+
+    .product-size-header-right {
+        background: #ffffff;
+        height: 6vw;
+        display: flex;
+        align-items: center;
+    }
+
+    .product-size-header-right p {
+        font-size: 3vw;
+        padding: 1.5vw;
+    }
+
+    .sizes-btn {
+        padding-top: 3vw;
+    }
+
+    .sizes-btn button {
+        font-size: 4vw;
+    }
+
+    .sizes-btn button.active {
+        /* font-size: 4vw; */
+        height: 10vw;
+        border-radius: 2vw;
+    }
+
+    .cart-section {
+        padding-top: 2vw;
+    }
+
+    .cart-btn {
+        height: 11vw;
+        font-size: 3vw;
+        gap: 2vw;
+    }
+
+    .cart-btn svg {
+        width: 4vw;
+        height: 4vw;
+    }
+
+    .offer {
+        height: 5vw;
+        font-size: 2vw;
+    }
+
+    /* .............. size chart...............................  */
+
+    .size-chart.active {
+        width: 100vw;
+        padding: 3.5vw;
+    }
+
+    .size-chart-box {
+        width: 100%;
+        padding: 0.8vw;
+        border-radius: 2vw;
+    }
+
+    .size-char-box-main {
+        width: 100%;
+        border-radius: 1.5vw;
+    }
+
+    .size-chart-header {
+        padding: 4vw 3vw;
+        border-radius: 2vw 2vw 0 0;
+    }
+
+    .size-chart-header h3 {
+        font-size: 4vw;
+    }
+
+    .size-chart-close svg {
+        height: 3vw;
+        width: 3vw;
+    }
+
+    .size-chart-close {
+        padding-right: 2vw;
+    }
+
+    .size-chart-table {
+        font-size: 3vw;
+        border-radius: 0 0 2vw 2vw
+    }
+
+    .size-chart-table td {
+        padding: 1vw;
+    }
+
+    /* ...................... search-slider......................  */
+
+
+    .search-top-header {
+        position: fixed;
+        align-items: center;
+        left: 68%;
+        width: 59vw;
+        height: 8.6vw;
+        border-radius: 1.5vw;
+        top: 2.5vw;
+    }
+
+    .search-hint {
+        font-size: 3.5vw;
+    }
+
+    .search__input {
+        padding-top: 3.5vw;
+        padding-right: 4vw;
+        font-size: 2.5vw;
+    }
+
+    .search-btn {
+        display: none;
+    }
+
+
+
+    .search-slider {
+        padding-top: 14vw;
+        align-items: flex-start;
+    }
+
+
+
+
+    .search-slider-box {
+        width: 100%;
+        height: auto;
+        padding: 2vw;
+        flex-direction: column;
+        gap: 5vw;
+        border-radius: 2vw;
+    }
+
+
+    .search-list {
+        width: 100%;
+        border-right: none;
+        border-bottom: 1px solid rgba(0, 0, 0, 0.2);
+        padding-bottom: 3vw;
+    }
+
+    .search-list p {
+        font-size: 3vw;
+        margin-bottom: 2vw;
+    }
+
+
+    .search-image-section {
+        width: 100%;
+        display: flex;
+        flex-direction: row;
+        overflow-x: auto;
+        gap: 4vw;
+        scrollbar-width: none;
+    }
+
+    .product-card {
+        min-width: 100%;
+        /* height: auto;
+    flex-shrink: 0;
+    scroll-snap-align: start;  */
+    }
+
+
+    .product-card img {
+        width: 100%;
+        height: 80vw;
+        object-fit: cover;
+        border-radius: 3vw 3vw 0 0;
+    }
+
+
+    .product-card p {
+        font-size: 4vw;
+        height: 7vw;
+        background: #ffffff33;
+        border-radius: 0 0 3vw 3vw;
+        text-align: center;
+        padding: 1vw;
+    }
+
+
+    /* ................ shop-all responsive .................  */
+
+    .Shop-All-header {
+        padding: 32vw 2vw 8vw;
+    }
+
+    .header-text {
+        padding: 1vw;
+    }
+
+    .header-text h1 {
+        font-size: 5vw;
+    }
+
+    .header-text p {
+        font-size: 2.5vw !important;
+        opacity: 0.7;
+    }
+
+    .shop-all-footer {
+        width: 100%;
+        height: 11vw;
+        background: linear-gradient(#ffffff5e, #ffffff5e);
+        backdrop-filter: blur(30px);
+    }
+
+    .footer-list {
+        padding: 3vw;
+        background: none;
+        gap: 6vw;
+        padding: 2vw;
+    }
+
+    .footer-list ul {
+        width: 66%;
+    }
+
+    .footer-list ul li {
+        gap: 2.7vw;
+        width: 70%;
+        font-size: 3vw;
+        background: none;
+    }
+
+    .filter-btn {
+        font-size: 2.5vw;
+        color: black;
+        height: 7vw;
+        padding: 0 3VW;
+    }
+
+    .filter-sort-size-box.active {
+        min-width: 95%;
+        height: 60%;
+        bottom: 1.5%;
+        top: unset;
+        border-radius: 4vw;
+        padding: 1.5vw;
+    }
+
+    .inner-size-box {
+        border-radius: 3vw;
+
+    }
+
+    .inner-box-header {
+        border-radius: 3vw 3vw 0 0;
+    }
+
+    .inner-box-header h5 {
+        font-size: 2.9vw;
+        padding: 1vw;
+    }
+
+    .filter-section h4 {
+        font-size: 3vw;
+        padding: 1vw;
+    }
+
+    .filter-buttons button {
+        font-size: 3vw;
+        padding: 2vw 6vw;
+    }
+
+    .filter-buttons {
+        gap: 3vw;
+        padding: 1vw;
+    }
+
+    .filter-footer {
+        padding: 3vw 2px;
+    }
+
+    .remove {
+        font-size: 3vw;
+        height: 13vw;
+        width: 45vw;
+        border-radius: 1.5vw
+    }
+
+    .apply {
+        font-size: 3vw;
+        height: 13vw;
+        width: 45vw;
+        border-radius: 1.5vw;
+    }
+
+
+
+
+
+
+
+
+}
